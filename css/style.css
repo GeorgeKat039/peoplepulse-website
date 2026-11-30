@@ -1,0 +1,308 @@
+/* =========================
+   PeoplePulse - Global Colors
+   ========================= */
+
+:root {
+    --pp-primary: #10283f;
+    --pp-accent: #4dd6bf;
+    --pp-light-text: #e2e8f0;
+    --pp-white: #ffffff;
+    --pp-light-bg: #f1f5f9;
+    --pp-dark-text: #334155;
+}
+
+/* =========================
+   Navigation Bar
+   ========================= */
+
+   .pp-navbar{
+    background-color: var(--pp-primary);
+    padding: 18px 0;
+   }
+
+   .pp-navbar .navbar-brand {
+    font-size: 26px;
+    font-weight: 700;
+    color: var(--pp-white);
+}
+
+.pp-navbar .nav-link {
+    color: var(--pp-light-text);
+    font-size: 16px;
+    transition: color 0.3s;
+}
+
+.pp-navbar .nav-link:hover {
+    color: var(--pp-accent);
+}
+
+.pp-navbar .nav-link.active {
+    color: var(--pp-accent);
+}
+
+.pp-brand-accent {
+    color: var(--pp-accent);
+}
+
+/* ==========================
+   Navigation Drawer
+   ========================== */
+
+.pp-drawer {
+    background-color: var(--pp-primary);
+    color: var(--pp-white);
+}
+
+.pp-drawer .drawer-title {
+    color: var(--pp-accent);
+    font-size: 22px;
+    font-weight: 600;
+}
+
+.pp-drawer .drawer-header {
+    border-bottom: 1px solid rgba(255, 255, 255, 0.15);
+}
+
+/* ==========================
+   Responsive Navigation
+   ========================== */
+
+@media (max-width: 991.98px) {
+
+    .pp-drawer .navbar-nav {
+        margin-left: 0;
+        width: 100%;
+    }
+
+    .pp-drawer .nav-link {
+        padding: 12px 16px;
+        font-size: 18px;
+    }
+
+}
+
+/* ==========================
+   Hero Section
+   ========================== */
+
+.pp-hero {
+    background-color: var(--pp-light-bg);
+}
+
+.pp-hero-subtitle {
+    color: #0d9488;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+}
+
+.pp-hero-title {
+    color: var(--pp-primary);
+    font-size: 56px;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+.pp-hero-description {
+    color: var(--pp-dark-text);
+    font-size: 20px;
+    line-height: 1.7;
+}
+
+/* ==========================
+   PeoplePulse Buttons
+   ========================== */
+
+.pp-btn-primary {
+    background-color: var(--pp-primary);
+    color: var(--pp-white);
+    border: 1px solid var(--pp-primary);
+    padding: 14px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.pp-btn-outline {
+    background-color: transparent;
+    color: var(--pp-primary);
+    border: 1px solid var(--pp-primary);
+    padding: 14px 28px;
+    font-size: 17px;
+    font-weight: 600;
+    border-radius: 8px;
+    text-decoration: none;
+    transition: all 0.3s ease;
+}
+
+.pp-btn-primary:hover {
+    background-color: var(--pp-accent);
+    color: var(--pp-primary);
+    border-color: var(--pp-accent);
+}
+
+.pp-btn-outline:hover {
+    background-color: var(--pp-primary);
+    color: var(--pp-white);
+    border-color: var(--pp-primary);
+}
+
+.pp-hero-image {
+    border-radius: 16px;
+    box-shadow: 0 10px 30px rgba(16, 40, 63, 0.15);
+}
+
+/* ==========================
+   Business Highlights Section
+   ========================== */
+
+.pp-highlights {
+    background-color: var(--pp-white);
+    padding: 50px 0;
+}
+
+.pp-highlight-item .bi {
+    font-size: 42px;
+    color: var(--pp-accent);
+}
+
+.pp-highlight-item h5 {
+    color: var(--pp-primary);
+    font-size: 18px;
+    font-weight: 600;
+    margin-top: 15px;
+    margin-bottom: 8px;
+}
+
+.pp-highlight-item p {
+    color: var(--pp-dark-text);
+    font-size: 15px;
+    margin-bottom: 0;
+}
+
+/* =========================
+   Our Solutions Section
+   ========================= */
+
+.pp-solutions {
+    background-color: var(--pp-light-bg);
+    padding: 70px 0;
+}
+
+/* =========================
+   Global Section Headings
+   ========================= */
+
+.pp-section-label {
+    color: #008f83;
+    font-size: 16px;
+    font-weight: 600;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.pp-section-title {
+    color: var(--pp-primary);
+    font-size: 36px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.pp-section-description {
+    color: var(--pp-dark-text);
+    font-size: 18px;
+    line-height: 1.7;
+}
+
+
+/* ==========================
+   Solution Cards
+   ========================== */
+
+.pp-card {
+    background-color: var(--pp-white);
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    height: 100%;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.pp-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 12px 25px rgba(16, 40, 63, 0.12);
+}
+
+.pp-card-icon {
+    background-color: #e9f7f5;
+    color: #008f83;
+    height: 100px;
+    border-radius: 8px;
+    margin-bottom: 20px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+.pp-card-icon i {
+    font-size: 42px;
+}
+
+.pp-card .card-title {
+    color: var(--pp-primary);
+    font-size: 20px;
+    font-weight: 700;
+    margin-bottom: 12px;
+}
+
+.pp-card .card-text {
+    color: var(--pp-dark-text);
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.pp-card-link {
+    color: var(--pp-primary);
+    font-size: 15px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: 0.3s ease;
+    margin-top: auto;
+}
+
+.pp-card-link:hover {
+    color: #008f83;
+}
+
+.pp-card .card-body {
+    display: flex;
+    flex-direction: column;
+}
+
+/* ==========================
+   Footer Section
+   ========================== */
+
+.pp-footer {
+    background-color: var(--pp-primary);
+    color: var(--pp-white);
+    padding: 30px 0;
+}
+
+.pp-footer-brand {
+    font-size: 24px;
+    font-weight: 700;
+    margin-bottom: 15px;
+}
+
+.pp-footer p {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+
