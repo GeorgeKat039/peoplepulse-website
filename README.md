@@ -7,6 +7,18 @@
 ![Responsive](https://img.shields.io/badge/Responsive-Yes-success)
 ![License](https://img.shields.io/badge/License-Proprietary-lightgrey)
 
+
+## Live Demo
+
+[![Live Website](https://img.shields.io/badge/Live%20Website-Visit%20PeoplePulse-008f83)](https://peoplepulse-website.onrender.com)
+
+The initial version of the PeoplePulse website is now
+live and hosted on Render.
+
+**Production domain:** www.peoplepulse.gr (coming soon)
+
+
+
 ## About PeoplePulse
 
 PeoplePulse is a business technology initiative focused on
@@ -51,7 +63,7 @@ registered domain:
 - Bootstrap Icons
 - Visual Studio Code
 - Git & GitHub
-- Render (planned hosting)
+- Render (Static Site Hosting)
 
 ## Current Features
 
@@ -79,7 +91,7 @@ registered domain:
 - [x] Responsive testing
 - [x] Copyright footer
 - [x] GitHub repository
-- [ ] Render deployment
+- [x] Render deployment
 
 ### Future Improvements
 
@@ -104,8 +116,9 @@ Navigation links to future pages may not be functional.
 
 - Development: Visual Studio Code / Live Server
 - Version Control: GitHub
-- Planned Hosting: Render Static Site
-- Production Domain: www.peoplepulse.gr
+- Hosting: Render Static Site
+- Live Demo: https://peoplepulse-website.onrender.com
+- Future Production Domain: www.peoplepulse.gr
 
 ## Developer
 
