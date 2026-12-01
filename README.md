@@ -78,6 +78,7 @@ registered domain:
 - Flexbox-based card alignment
 - Smooth card hover effects
 - Copyright footer
+- Sticky navigation bar using Bootstrap utilities
 
 ## Development Roadmap
 
@@ -95,7 +96,7 @@ registered domain:
 
 ### Future Improvements
 
-- [ ] Sticky navigation bar
+- [x] Sticky navigation bar
 - [ ] Solutions page
 - [ ] Projects and portfolio page
 - [ ] About Us page
