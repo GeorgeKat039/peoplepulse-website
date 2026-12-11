@@ -1,0 +1,93 @@
+/* =================================
+   Solutions Hero Section
+================================= */
+
+.pp-solutions-hero{
+    background-color: var(--pp-light-bg);
+    padding: 80px;
+}
+
+.pp-solutions-hero-title {
+    color: var(--pp-primary);
+    font-size: clamp(32px,4vw,48px);
+    font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.pp-solutions-hero-description {
+    color: var(--pp-dark-text);
+    font-size: 18px;
+    line-height: 1.7;
+    max-width: 750px;
+    margin: 0 auto;
+}
+
+/* =================================
+   Solutions Sections
+================================= */
+
+.pp-solution-section {
+    background-color: var(--pp-white);
+    padding: 70px 0;
+}
+
+.pp-solution-alt {
+    background-color: var(--pp-light-bg);
+}
+
+.pp-solution-image {
+    width: 100%;
+    border-radius: 16px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.10);
+}
+
+.pp-solution-title{
+   color: var(--pp-primary); 
+   font-size: clamp(26px, 3vw, 36px);
+       font-weight: 700;
+    margin-bottom: 20px;
+}
+
+.pp-solution-description {
+    color: var(--pp-dark-text);
+    font-size: 17px;
+    line-height: 1.8;
+    margin-bottom: 24px;
+}
+
+/* Solutions Services List */
+.pp-solution-list {
+    list-style: none;
+    padding-left: 0;
+    margin-bottom: 24px;
+}
+
+.pp-solution-list li {
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
+    color: var(--pp-dark-text);
+    font-size: 16px;
+    margin-bottom: 10px;
+}
+
+.pp-solution-list i {
+    color: #008f83;
+    font-size: 18px;
+    flex-shrink: 0;
+}
+
+/* Solutions Project Link */
+
+.pp-solution-link {
+    color: #008f83;
+    font-size: 16px;
+    font-weight: 600;
+    text-decoration: none;
+    transition: color 0.2s ease;
+}
+
+.pp-solution-link:hover {
+    color: var(--pp-primary);
+    text-decoration: underline;
+}

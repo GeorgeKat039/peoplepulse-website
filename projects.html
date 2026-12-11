@@ -1,0 +1,658 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeoplePulse | Projects</title>
+
+    <!-- Bootstrap 6 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Projects CSS -->
+    <link rel="stylesheet" href="css/projects.css">
+</head>
+<body>
+    
+    <!-- Navigation Bar -->
+     <nav class="navbar lg:navbar-expand pp-navbar sticky-top" data-bs-theme="dark">
+
+        <div class="container">
+
+            <!--Brand logo-->
+            <a class="navbar-brand" href="index.html">People<span class="pp-brand-accent">Pulse</span></a>
+
+             <!-- Mobile Navigation Button -->
+            <button class="btn-icon navbar-toggler"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>   
+
+            <!-- Navigation Drawer -->
+             <dialog class="drawer drawer-end pp-drawer" id="mainNavbar" aria-labelledby="mainNavbarLabel">
+
+                <!-- Drawer Header -->
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="mainNavbarLabel">Menu</h5>     
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                    </button>
+                </div>    
+
+                <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" aria-current="page" href="index.html">Home</a>
+                            </li>
+
+                            <!-- Solutions Dropdown Menu -->
+                            <li class="nav-item">
+                                
+                                <button class="nav-link"
+                                    type="button"
+                                    data-bs-toggle="menu"
+                                    aria-expanded="false">
+                                    Solutions 
+                                    <i class="bi bi-chevron-down ms-1"
+                                        aria-hidden="true"></i>
+                                </button>
+
+                                <div class="menu pp-menu">
+
+                                    <a class="menu-item"
+                                        href="solutions.html#software">
+                                        Software &amp; Business Applications
+                                    </a>
+
+                                    <a class="menu-item"
+                                        href="solutions.html#automation">
+                                        Excel &amp; Business Automation
+                                    </a>
+
+                                    <a class="menu-item"
+                                        href="solutions.html#hr-technology">
+                                        HR Technology &amp; Analytics
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="solutions.html">
+                                        All Solutions
+                                    </a>
+
+                                </div>
+
+                            </li>
+
+                            <!-- Training Menu -->
+                            <li class="nav-item">
+
+                                <button class="nav-link"
+                                        type="button"
+                                        data-bs-toggle="menu"
+                                        aria-expanded="false">
+
+                                    Training &amp; Consulting
+                                    <i class="bi bi-chevron-down ms-1"
+                                    aria-hidden="true"></i>
+
+                                </button>
+
+                                <div class="menu pp-menu">
+
+                                    <a class="menu-item" href="training.html#excel">
+                                        Excel Level I &amp; Level II
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#advanced-excel">
+                                        Advanced Excel
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#vba">
+                                        Excel VBA
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#office">
+                                        Microsoft Office
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#corporate">
+                                        Corporate Training
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="training.html#hr-consulting">
+                                        HR Consulting
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="training.html">
+                                        All Training &amp; Consulting
+                                    </a>
+
+                                </div>
+
+                            </li>
+
+                            <li class="nav-item ">
+                                <a class="nav-link active" href="projects.html">Projects</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"  href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                </div>
+
+             </dialog>   
+        </div>
+
+     </nav>
+
+    <!-- Main Content -->
+    <main>
+
+    <!-- Projects Hero Section -->
+        <Section class="pp-projects-hero">
+
+            <div class="container text-center">
+
+                <p class="pp-section-label">
+                    O U R　 P R O J E C T S
+                </p>
+
+                <h1 class="pp-projects-hero-title">
+                    Turning ideas into practical solutions.
+                </h1>
+
+                <p class="pp-projects-hero-description">
+                    Explore our portfolio of business applications,
+                    automation tools, HR technology solutions and educational projects.
+                    Built with passion, expertise and a practical approach to technology.
+                </p>
+
+            </div>
+
+        </Section>
+    <!-- Project Filters -->
+
+        <section class="pp-project-filters">
+
+            <div class="container">
+
+                <div class="d-flex flex-wrap justify-content-center gap-3">
+
+                    <button type="button"
+                            class="pp-filter-btn active"
+                            data-filter="all">
+                        All Projects
+                    </button>
+
+                    <button type="button"
+                            class="pp-filter-btn"
+                            data-filter="software">
+                        Software
+                    </button>
+
+                    <button type="button"
+                            class="pp-filter-btn"
+                            data-filter="automation">
+                        Automation
+                    </button>
+
+                    <button type="button"
+                            class="pp-filter-btn"
+                            data-filter="hr">
+                        HR Technology
+                    </button>
+
+                    <button type="button"
+                            class="pp-filter-btn"
+                            data-filter="education">
+                        Educational &amp; Games
+                    </button>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    <!-- Projects Grid -->
+
+    <section class="pp-projects-grid">
+
+        <div class="container">
+
+            <div class="row g-4">
+
+                <!-- Supermarket ERP -->
+                <div class="col-12 md:col-6 lg:col-4 xl:col-3 pp-project-item" data-category="software">
+
+                    <div class="card pp-project-card">
+
+                        <img src="images/projects/supermarket-erp.png"
+                         class="card-img-top pp-project-image"
+                         alt="Supermarket ERP Application">
+
+                        <div class="card-body">
+
+                            <p class="pp-project-category">
+                                SOFTWARE &amp; BUSINESS APPLICATIONS
+                            </p>
+
+                            <h3 class="pp-project-title">
+                                Supermarket ERP
+                            </h3>
+
+                            <p class="pp-project-description">
+                                A retail ERP system for managing supermarket
+                                inventory, store operations and warehouse orders.
+                            </p>
+
+                            <div class="pp-project-technologies">
+
+                                <span>Python</span>
+                                <span>Flask</span>
+                                <span>SQLite</span>
+                                <span>HTML</span>
+                                <span>CSS</span>
+
+                            </div>
+
+                            <div class="pp-project-bottom">
+
+                                <span class="pp-project-status pp-status-development">
+                                    In Development
+                                </span>
+
+                                <a href="#" class="pp-project-link">
+                                    View Project &rarr;
+                                </a>
+
+                        </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Fuel Trip Calculator -->
+
+                <div class="col-12 md:col-6 lg:col-4 xl:col-3 pp-project-item"
+                    data-category="automation">
+
+                    <div class="card pp-project-card">
+
+                        <img src="images/projects/fuel-trip-calculator.png"
+                            class="card-img-top pp-project-image"
+                            alt="Fuel Trip Calculator Application">
+
+                        <div class="card-body">
+
+                            <p class="pp-project-category">
+                                EXCEL &amp; BUSINESS AUTOMATION
+                            </p>
+
+                            <h3 class="pp-project-title">
+                                Fuel Trip Calculator
+                            </h3>
+
+                            <p class="pp-project-description">
+                                A practical tool for calculating fuel consumption,
+                                trip costs and fuel efficiency.
+                            </p>
+
+                            <div class="pp-project-technologies">
+                                <span>Python</span>
+                            </div>
+
+                            <div class="pp-project-bottom">
+
+                                <span class="pp-project-status pp-status-completed">
+                                    Completed
+                                </span>
+
+                                <button type="button"
+                                        class="pp-project-link"
+                                        data-bs-toggle="dialog"
+                                        data-bs-target="#fuelTripDialog">
+                                View Project &rarr;    
+                                </button>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- PeoplePulse ATS -->
+
+                <div class="col-12 md:col-6 lg:col-4 xl:col-3 pp-project-item"
+                    data-category="hr">
+
+                    <div class="card pp-project-card">
+
+                        <img src="images/projects/peoplepulse-ats.png"
+                            class="card-img-top pp-project-image"
+                            alt="PeoplePulse Applicant Tracking System">
+
+                        <div class="card-body">
+
+                            <p class="pp-project-category">
+                                HR TECHNOLOGY &amp; ANALYTICS
+                            </p>
+
+                            <h3 class="pp-project-title">
+                                PeoplePulse ATS
+                            </h3>
+
+                            <p class="pp-project-description">
+                                A recruitment management application for tracking
+                                candidates, interviews and hiring decisions.
+                            </p>
+
+                            <div class="pp-project-technologies">
+                                <span>Excel</span>
+                                <span>VBA</span>
+                                <span>UserForms</span>
+                            </div>
+
+                            <div class="pp-project-bottom">
+
+                                <span class="pp-project-status pp-status-completed">
+                                    Completed
+                                </span>
+
+                                <a href="#" class="pp-project-link">
+                                    View Project &rarr;
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <!-- Math Challenge -->
+
+                <div class="col-12 md:col-6 lg:col-4 xl:col-3 pp-project-item"
+                    data-category="education">
+
+                    <div class="card pp-project-card">
+
+                        <img src="images/projects/math-challenge.png"
+                            class="card-img-top pp-project-image"
+                            alt="Math Challenge Educational Game">
+
+                        <div class="card-body">
+
+                            <p class="pp-project-category">
+                                EDUCATIONAL &amp; GAMES
+                            </p>
+
+                            <h3 class="pp-project-title">
+                                Math Challenge
+                            </h3>
+
+                            <p class="pp-project-description">
+                                An interactive mathematics game with difficulty
+                                levels, random challenges and score tracking.
+                            </p>
+
+                            <div class="pp-project-technologies">
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+                            </div>
+
+                            <div class="pp-project-bottom">
+
+                                <span class="pp-project-status pp-status-live">
+                                    Live Demo
+                                </span>
+
+                                <a href="https://georgekat039.github.io/math-challenge/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                                class="pp-project-link">
+                                    Play Game &rarr;
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Call to Action -->
+
+</main> 
+
+    <!-- Footer Section -->
+
+    <footer class="pp-footer">
+
+        <div class="container text-center">
+
+            <h5 class="pp-footer-brand">
+                People<span class="pp-brand-accent">Pulse</span>
+            </h5>
+
+            <p>
+                &copy; 2026 PeoplePulse |
+                Developed by George Katopodis
+            </p>
+
+            <p>All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- Fuel Trip Calculator Dialog -->
+     <!--Modal Fuel Trip Calculator-->
+     <dialog class="dialog dialog-lg pp-project-dialog" id="fuelTripDialog" 
+             aria-labelledby="fuelTripDialogLabel">
+
+        <!-- Dialog Header -->
+         <div class="dialog-header">
+            
+            <div class="pp-dialog-heading">
+                <p class="pp-dialog-label">PEOPLEPULSE PROJECTS</p>
+                <h2 class="dialog-title" id="fuelTripDialogLabel">Fuel Trip Calculator</h2>
+             </div>  
+
+                <button type="button"
+                        class="btn-close"
+                        data-bs-dismiss="dialog"
+                        aria-label="Close">
+                </button>
+           
+         </div>   
+         <!-- Dialog Body -->
+
+        <div class="dialog-body">
+
+            <div class="row g-4">
+
+                <!-- Project Image -->
+
+                <div class="col-12 lg:col-6">
+
+                    <img src="images/projects/fuel-trip-calculator.png"
+                        class="img-fluid pp-dialog-image"
+                        alt="Fuel Trip Calculator GUI Design Concept">
+
+                    <p class="pp-dialog-image-caption">
+                        GUI Edition v2.0 — Design Concept
+                    </p>
+
+                </div>
+
+                <!-- Project Information -->
+
+                <div class="col-12 lg:col-6">
+
+                    <h3 class="pp-dialog-subtitle">
+                        Project Overview
+                    </h3>
+
+                    <p>
+                        A practical Python application designed to
+                        simplify fuel consumption and travel cost
+                        calculations.
+                    </p>
+
+                    <h3 class="pp-dialog-subtitle">
+                        Key Features
+                    </h3>
+
+                    <ul class="pp-dialog-features">
+
+                        <li>
+                            <i class="bi bi-check-circle"></i>
+                            Fuel efficiency calculation
+                        </li>
+
+                        <li>
+                            <i class="bi bi-check-circle"></i>
+                            Trip cost estimation
+                        </li>
+
+                        <li>
+                            <i class="bi bi-check-circle"></i>
+                            Required fuel calculation
+                        </li>
+
+                        <li>
+                            <i class="bi bi-check-circle"></i>
+                            Input validation
+                        </li>
+
+                        <li>
+                            <i class="bi bi-check-circle"></i>
+                            Error handling
+                        </li>
+
+                    </ul>
+
+                </div>
+
+            </div>
+
+            <hr>
+
+            <!-- Technologies -->
+
+            <h3 class="pp-dialog-subtitle">
+                Technologies
+            </h3>
+
+            <div class="pp-project-technologies">
+
+                <span>Python</span>
+                <span>Terminal Application</span>
+
+            </div>
+
+            <hr>
+
+            <!-- Development Roadmap -->
+
+            <h3 class="pp-dialog-subtitle">
+                Development Roadmap
+            </h3>
+
+            <div class="pp-dialog-roadmap">
+
+                <div class="pp-roadmap-item">
+
+                    <span>
+                        <i class="bi bi-check-circle"></i>
+                        v1.0 — Terminal Edition
+                    </span>
+
+                    <span class="pp-project-status pp-status-completed">
+                        Completed
+                    </span>
+
+                </div>
+
+                <div class="pp-roadmap-item">
+
+                    <span>
+                        <i class="bi bi-clock"></i>
+                        v2.0 — GUI Edition
+                    </span>
+
+                    <span class="pp-project-status pp-status-development">
+                        Planned
+                    </span>
+
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Dialog Footer -->
+
+        <div class="dialog-footer">
+
+            <button type="button"
+                class="btn-solid theme-primary"
+                data-bs-dismiss="dialog">
+                Close
+            </button>
+
+        </div>
+
+     </dialog>
+
+
+    <!-- Bootstrap 6 JavaScript -->
+    <script type="module"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+
+    <!-- Projects JavaScript -->
+<script src="js/projects.js"></script>
+</body>
+</html>

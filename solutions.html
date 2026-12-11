@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="en" data-bs-theme="light">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PeoplePulse | Business Solutions</title>
+
+    <!-- Bootstrap 6 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+    <!-- Global CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Solutions Page CSS -->
+    <link rel="stylesheet" href="css/solutions.css">    
+</head>
+
+<body>
+
+    <!-- Navigation Bar -->
+     <nav class="navbar lg:navbar-expand pp-navbar sticky-top" data-bs-theme="dark">
+
+        <div class="container">
+
+            <!--Brand logo-->
+            <a class="navbar-brand" href="index.html">People<span class="pp-brand-accent">Pulse</span></a>
+
+             <!-- Mobile Navigation Button -->
+            <button class="btn-icon navbar-toggler"
+                    type="button"
+                    data-bs-toggle="drawer"
+                    data-bs-target="#mainNavbar"
+                    aria-controls="mainNavbar"
+                    aria-label="Toggle navigation">
+
+                <span class="navbar-toggler-icon"></span>
+            </button>   
+
+            <!-- Navigation Drawer -->
+             <dialog class="drawer drawer-end pp-drawer" id="mainNavbar" aria-labelledby="mainNavbarLabel">
+
+                <!-- Drawer Header -->
+                <div class="drawer-header">
+                    <h5 class="drawer-title" id="mainNavbarLabel">Menu</h5>     
+
+                    <button type="button"
+                            class="btn-close"
+                            data-bs-dismiss="drawer"
+                            aria-label="Close">
+                    </button>
+                </div>    
+
+                <div class="drawer-body">
+                        <ul class="navbar-nav ms-auto">
+                            <li class="nav-item">
+                                <a class="nav-link" href="index.html">Home</a>
+                            </li>
+
+                            <!-- Solutions Dropdown Menu -->
+                            <li class="nav-item">
+                                
+                                <button class="nav-link active"
+                                    type="button"
+                                    data-bs-toggle="menu"
+                                    aria-expanded="false">
+                                    Solutions 
+                                    <i class="bi bi-chevron-down ms-1"
+                                        aria-hidden="true"></i>
+                                </button>
+
+                                <div class="menu pp-menu">
+
+                                    <a class="menu-item"
+                                        href="solutions.html#software">
+                                        Software &amp; Business Applications
+                                    </a>
+
+                                    <a class="menu-item"
+                                        href="solutions.html#automation">
+                                        Excel &amp; Business Automation
+                                    </a>
+
+                                    <a class="menu-item"
+                                        href="solutions.html#hr-technology">
+                                        HR Technology &amp; Analytics
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="solutions.html" aria-current="page">
+                                        All Solutions
+                                    </a>
+
+                                </div>
+
+                            </li>
+
+                            <!-- Training Menu -->
+                            <li class="nav-item">
+
+                                <button class="nav-link"
+                                        type="button"
+                                        data-bs-toggle="menu"
+                                        aria-expanded="false">
+
+                                    Training &amp; Consulting
+                                    <i class="bi bi-chevron-down ms-1"
+                                    aria-hidden="true"></i>
+
+                                </button>
+
+                                <div class="menu pp-menu">
+
+                                    <a class="menu-item" href="training.html#excel">
+                                        Excel Level I &amp; Level II
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#advanced-excel">
+                                        Advanced Excel
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#vba">
+                                        Excel VBA
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#office">
+                                        Microsoft Office
+                                    </a>
+
+                                    <a class="menu-item" href="training.html#corporate">
+                                        Corporate Training
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="training.html#hr-consulting">
+                                        HR Consulting
+                                    </a>
+
+                                    <hr class="menu-divider">
+
+                                    <a class="menu-item" href="training.html">
+                                        All Training &amp; Consulting
+                                    </a>
+
+                                </div>
+
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="projects.html">Projects</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link" href="about.html">About</a>
+                            </li>
+
+                            <li class="nav-item">
+                                <a class="nav-link"  href="contact.html">Contact</a>
+                            </li>
+                        </ul>
+                </div>
+
+             </dialog>   
+        </div>
+
+     </nav>
+
+    <!-- Main Content -->
+    <main>
+
+        <!-- Solutions Hero Section -->
+
+        <section class="pp-solutions-hero">
+
+                <div class="container text-center">
+
+                    <p class="pp-section-label">
+                        OUR SOLUTIONS
+                    </p>
+
+                    <h1 class="pp-solutions-hero-title">
+                        Technology built around your business.
+                    </h1>
+
+                    <p class="pp-solutions-hero-description">
+                        Practical, flexible and scalable solutions
+                        that combine business expertise with modern technology.
+                    </p>
+
+                    <!-- Solutions Navigation -->
+
+                    <div class="d-flex flex-wrap justify-content-center gap-3 mt-4">
+
+                        <a href="#software"
+                        class="btn-outline theme-primary pp-btn-outline">
+                            Software
+                        </a>
+
+                        <a href="#automation"
+                        class="btn-outline theme-primary pp-btn-outline">
+                            Automation
+                        </a>
+
+                        <a href="#hr-technology"
+                        class="btn-outline theme-primary pp-btn-outline">
+                            HR Technology
+                        </a>
+
+                    </div>
+
+                </div>
+
+        </section>
+
+        <!-- Software & Business Applications -->
+        <section class="pp-solution-section" id="software">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <div class="col-12 lg:col-6 p-4">
+
+                        <!-- Image Column -->
+                        <img src="images/solutions/software-solutions.png"
+                        alt="PeoplePulse Development Workspace"
+                        class="img-fluid pp-solution-image">
+                    </div>
+
+                    <div class="col-12 lg:col-6 p-4">
+                        <!-- Content Column -->
+                        <p class="pp-section-label">01 — SOFTWARE</p>
+                        <h2 class="pp-solution-title">Software & Business Applications</h2>
+
+                        <p class="pp-solution-description">We design and develop custom software applications that simplify business operations,
+                            improve productivity and support sustainable business growth.
+                            Our solutions are built around real business needs, combining functionality, 
+                            flexibility and ease of use.
+                        </p>
+
+                        <ul class="pp-solution-list" role="list">
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Custom Web Applications
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Desktop Applications
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                ERP Systems
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Database Applications
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Business Management Systems
+                            </li>
+                        </ul>
+
+                        <a href="projects.html" class="pp-solution-link">
+                            Explore Projects &rarr;
+                        </a>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Excel & Business Automation -->
+        <section class="pp-solution-section pp-solution-alt" id="automation">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+
+                    <div class="col-12 lg:col-6 p-4 order-1 lg:order-2">
+                    <!-- Image Column -->
+                        <img src="images/solutions/business-automation.png"
+                        alt="PeoplePulse Excel and Business Automation Dashboard"
+                        class="img-fluid pp-solution-image">
+                    </div>
+                    
+                    <!-- Content Column -->
+                    <div class="col-12 lg:col-6 p-4 order-2 lg:order-1">
+
+                        <p class="pp-section-label">02 — AUTOMATION</p>
+                        <h2 class="pp-solution-title">Excel & Business Automation</h2>
+
+                        <p class="pp-solution-description">
+                        We transform complex and time-consuming business processes into efficient, automated workflows. 
+                        Using advanced Excel, VBA and database technologies, 
+                        we develop practical solutions that reduce manual work, 
+                        improve accuracy and support better business decisions.      
+                        </p>
+
+                        <ul class="pp-solution-list" role="list">
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Advanced Excel Solutions
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                VBA Applications
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Automated Reporting
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Business Dashboards
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Microsoft Access Solutions
+                            </li>
+                            <li>
+                                <i class="bi bi-check-circle" aria-hidden="true"></i>
+                                Workflow Automation
+                            </li>
+                        </ul>
+
+                        <a href="projects.html" class="pp-solution-link">
+                            Explore Projects &rarr;
+                        </a>
+
+                    </div>
+
+
+
+                </div>
+
+
+
+            </div>
+
+        </section>
+
+        <!-- HR Technology & Analytics -->
+
+        <section class="pp-solution-section" id="hr-technology">
+
+            <div class="container">
+
+                <div class="row align-items-center g-5">
+
+                    <!-- Image Column -->
+                    <div class="col-12 lg:col-6 p-4">
+
+                        <img src="images/solutions/hr-technology.png"
+                            alt="PeoplePulse HR Technology and People Analytics"
+                            class="img-fluid pp-solution-image">
+
+                    </div>
+
+                    <!-- Content Column -->
+                    <div class="col-12 lg:col-6 p-4">
+
+                        <p class="pp-section-label">
+                            03 — HR TECHNOLOGY
+                        </p>
+
+                        <h2 class="pp-solution-title">
+                            HR Technology &amp; Analytics
+                        </h2>
+
+                        <p class="pp-solution-description">
+                            Combining 28 years of Human Resources expertise
+                            with modern technology, we develop practical HR
+                            solutions that simplify workforce management,
+                            improve operational efficiency and support
+                            data-driven decision-making.
+                            Our approach bridges the gap between HR strategy
+                            and software development.
+                        </p>
+
+                        <ul class="pp-solution-list" role="list">
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                Leave &amp; Absence Management
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                Applicant Tracking Systems (ATS)
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                HR Information Systems (HRIS)
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                HR KPIs &amp; People Analytics
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                Performance Management Systems
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                Compensation &amp; Pay Gap Analytics
+                            </li>
+
+                            <li>
+                                <i class="bi bi-check-circle"
+                                aria-hidden="true"></i>
+                                Learning Management Systems (LMS)
+                            </li>
+
+                        </ul>
+
+                        <a href="projects.html" class="pp-solution-link">
+                            Explore Projects &rarr;
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Call to Action Section -->
+
+    </main>
+
+
+    
+       <!-- Footer Section -->
+
+    <footer class="pp-footer">
+
+        <div class="container text-center">
+
+            <h5 class="pp-footer-brand">
+                People<span class="pp-brand-accent">Pulse</span>
+            </h5>
+
+            <p>
+                &copy; 2026 PeoplePulse |
+                Developed by George Katopodis
+            </p>
+
+            <p>All rights reserved.</p>
+
+        </div>
+
+    </footer>
+
+    <!-- JavaScript -->
+    <!-- Bootstrap 6 JavaScript -->
+    <script type="module"
+            src="https://cdn.jsdelivr.net/npm/bootstrap@6.0.0-alpha.2/dist/js/bootstrap.bundle.min.js">
+    </script>
+
+    <!-- Custom JavaScript -->
+    <script src="js/main.js"></script>
+</body>
+
+</html>

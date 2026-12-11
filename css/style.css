@@ -109,6 +109,14 @@
     line-height: 1.7;
 }
 
+.pp-hero-tagline {
+    color: #008f83;
+    font-size: 16px;
+    font-weight: 600;
+    line-height: 1.6;
+    margin-top: 20px;
+}
+
 /* ==========================
    PeoplePulse Buttons
    ========================== */
@@ -303,6 +311,35 @@
 .pp-footer p {
     font-size: 14px;
     margin-bottom: 5px;
+}
+
+/* PeoplePulse Dropdown Menu */
+
+.pp-menu {
+    background-color: var(--pp-white);
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    padding: 8px;
+    min-width: 280px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.12);
+}
+
+.pp-menu .menu-item {
+    color: var(--pp-primary);
+    font-size: 14px;
+    padding: 10px 14px;
+    border-radius: 5px;
+    transition: 0.2s;
+}
+
+.pp-menu .menu-item:hover,
+.pp-menu .menu-item:focus-visible {
+    background-color: #e5f4f1;
+    color: #008f83;
+}
+
+.pp-menu .menu-divider {
+    border-color: #e2e8f0;
 }
 
 
